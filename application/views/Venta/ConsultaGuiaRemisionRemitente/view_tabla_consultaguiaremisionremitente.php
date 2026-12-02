@@ -25,7 +25,7 @@
           <span data-bind="text : Numero"></span>
         </td>
         <td class="">
-          <span data-bind="text : FechaEmision"></span>
+          <span data-bind="text : FechaEmision() + ' - ' + HoraRegistro()"></span>
         </td>
         <td class="">
           <span data-bind="text : RazonSocialDestinatario"></span>

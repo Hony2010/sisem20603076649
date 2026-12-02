@@ -258,6 +258,7 @@ class mGuiaRemisionRemitente extends CI_Model {
                   TD.NombreAbreviado, PD.IdPersona, 
                   PD.RazonSocial as RazonSocialDestinatario, PD.NumeroDocumentoIdentidad as NumeroDocumentoIdentidadDestinatario, PD.Direccion,
                   PT.RazonSocial as RazonSocialTransportista, PT.NumeroDocumentoIdentidad as NumeroDocumentoIdentidadTransportista
+                  DATE_FORMAT(GRR.FechaRegistro, '%h:%i %p') AS HoraRegistro
                   FROM GuiaRemisionRemitente AS GRR
                   LEFT JOIN TipoDocumento AS TD ON TD.IdTipoDocumento = GRR.IdTipoDocumento
                   
