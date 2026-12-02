@@ -59,7 +59,7 @@ class mResumenDiario extends CI_Model {
           inner join tipodocumentoidentidad tdi on tdi.IdTipoDocumentoIdentidad =p.IdTipoDocumentoIdentidad
           left join documentoreferencia dr on dr.IdComprobanteNota = cv.IdComprobanteVenta
           where
-          td.CodigoTipoDocumento = '$codigo_tipo_documento_serie' AND
+          cv.SerieDocumento like '%$codigo_serie%' and
           (cv.SerieDocumento like '%$NumeroDocumento%' or
           cv.NumeroDocumento like '%$NumeroDocumento%')  and
           (p.RazonSocial like '%$RazonSocial%' or
